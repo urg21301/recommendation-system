@@ -1,1 +1,1 @@
-# recommendation-system
+# recommender-system
